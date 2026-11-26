@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Togo — a dog journal for the whole family</title>
+<meta name="description" content="One dog, a whole family looking after them. Keep walks, meals and medication in one shared journal, so everyone knows what’s already been done.">
+<link rel="alternate" hreflang="en" href="https://viktoriiaseliver.github.io/togo/en/index.html">
+<link rel="alternate" hreflang="fr" href="https://viktoriiaseliver.github.io/togo/fr/index.html">
+<link rel="alternate" hreflang="kk" href="https://viktoriiaseliver.github.io/togo/kk/index.html">
+<link rel="alternate" hreflang="ru" href="https://viktoriiaseliver.github.io/togo/ru/index.html">
+<link rel="alternate" hreflang="uk" href="https://viktoriiaseliver.github.io/togo/uk/index.html">
+<link rel="alternate" hreflang="x-default" href="https://viktoriiaseliver.github.io/togo/en/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Togo">
+<meta property="og:title" content="Togo — a dog journal for the whole family">
+<meta property="og:description" content="One dog, a whole family looking after them. Keep walks, meals and medication in one shared journal, so everyone knows what’s already been done.">
+<meta property="og:url" content="https://viktoriiaseliver.github.io/togo/">
+<meta property="og:image" content="https://viktoriiaseliver.github.io/togo/icon-1024.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function () {
+  var wanted = navigator.languages || [navigator.language || "en"];
+  var known = ["en", "fr", "kk", "ru", "uk"];
+  for (var i = 0; i < wanted.length; i++) {
+    var tag = String(wanted[i]).toLowerCase();
+    for (var j = 0; j < known.length; j++) {
+      if (tag.indexOf(known[j]) === 0) {
+        location.replace(known[j] + "/index.html"); return;
+      }
+    }
+  }
+  location.replace("en/index.html");
+})();
+</script>
+</head>
+<body>
+<main>
+<header>
+  <div class="name">Togo</div>
+  <h1>Togo</h1>
+  <p class="updated">Choose a language. Выберите язык.</p>
+</header>
+
+<p class="lang"><a href="en/index.html">English</a></p>
+<p class="lang"><a href="fr/index.html">Français</a></p>
+<p class="lang"><a href="kk/index.html">Қазақша</a></p>
+<p class="lang"><a href="ru/index.html">Русский</a></p>
+<p class="lang"><a href="uk/index.html">Українська</a></p>
+
+<footer>
+  <p><a href="mailto:viktoriia.seliver@gmail.com">viktoriia.seliver@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
