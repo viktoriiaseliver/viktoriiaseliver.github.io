@@ -43,7 +43,7 @@
 <p>A subscription purchase is handled by Apple (StoreKit). The app checks the subscription status on the phone itself; we receive and see no payment details.</p>
 <p>The vet report, the CSV export and the backup file go out only when you tap “Share” or “Save” yourself, and only to the place you picked in the system dialog. While it is being sent, the app puts such a file in a temporary folder and deletes it by itself: usually after a couple of minutes, or at the next launch if the app was closed in the meantime.</p>
 <p>If “Share iPhone Analytics with developers” is on in iPhone settings, Apple may send us anonymous crash reports and statistics. That is an iPhone setting, not an app setting.</p>
-<p>Reminders are local: they are scheduled on the phone itself and do not go through any server of ours. To keep the shared diary up to date, iCloud sends the app service signals saying “something changed” — they carry no text of your records.</p>
+<p>Reminders are local: they are scheduled on the phone itself and do not go through any server of ours. Notifications about new entries do not contain their text.</p>
 <h2>Invitations and roles</h2>
 <p>The shared diary is an iCloud share (CloudKit). The records sit in a separate zone of your iCloud, and that zone is what you share; our server takes no part.</p>
 <p>Only someone you chose in the system “Share” dialog, and who accepted the invitation with their own Apple ID, can get in. You can pass the invitation on as a link, a QR code or a code, but nobody who is merely forwarded the address gets in. The invitation has no expiry: access lasts until you remove the person.</p>
@@ -54,7 +54,8 @@
 <p>You can export your records to CSV in “Settings → Data and privacy” and save the whole diary to a file in “Settings → Transfer and restore”. No emails and no waiting.</p>
 <p>“Delete the whole diary” (in the same “Data and privacy”) erases the records, dogs, treatment schedules and family on this device, and the change goes through to your copy in iCloud. It cannot be undone: export a CSV first.</p>
 <p>If the diary is shared and you are its owner, deleting removes the records for your family too, and from the iCloud server. The app warns you about this right before deleting.</p>
-<p>If you simply delete the app, the copy in iCloud stays and comes back when you reinstall; you can remove it completely in your iPhone’s iCloud settings, under storage management. We keep no copies of our own, so there is nothing to delete on our side.</p>
+<p>Only the owner can delete the whole diary. If you were invited, ask the owner to remove you — the entries will disappear from your phone.</p>
+<p>If you simply delete the app, the copy in iCloud stays and comes back when you reinstall; you can remove it completely in “Settings → your name → iCloud → Manage Storage”. We keep no copies of our own, so there is nothing to delete on our side.</p>
 <h2>Children</h2>
 <p>The app is not meant for unsupervised use by children under 13. The “helper” role is designed for a child using an adult’s phone.</p>
 <h2>Get in touch</h2>
