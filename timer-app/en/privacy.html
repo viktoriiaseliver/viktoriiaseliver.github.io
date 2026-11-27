@@ -34,7 +34,7 @@
 <header>
   <div class="name">Five More Minutes</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective 25 August 2026. Updated 27 November 2026: location ("Always" for the "I'm leaving" mark), editing and deleting events, what Pro includes, microphone.</p>
+  <p class="updated">Effective 25 August 2026. Updated 27 November 2026: added the “How the app works” section; clarified what syncs through iCloud, and how location (“Always” for the “I’m leaving” mark), editing and deleting events, Pro and the microphone work.</p>
   <p class="lang"><strong>English</strong> · <a href="../ru/privacy.html">Русский</a> · <a href="../uk/privacy.html">Українська</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../es/privacy.html">Español</a> · <a href="../fr/privacy.html">Français</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ja/privacy.html">日本語</a> · <a href="../pt-br/privacy.html">Português</a> · <a href="../ar/privacy.html">العربية</a></p>
 </header>
 
@@ -44,17 +44,32 @@
   <p>The developer has no access to your calendar, your location, your voice recordings or your purchases.</p>
 </div>
 
+<h2>How the app works</h2>
+<p>In plain words: what the app does, and what happens to your data while it does it. The table and sections below give the detail.</p>
+<ul>
+  <li><strong>When to leave.</strong> The app takes the start of the event and subtracts the travel time and your getting-ready time (and parking time, if you set it). That gives the moment you need to leave, and the countdown runs to that moment, not to the start of the meeting.</li>
+  <li><strong>Calendar.</strong> The app reads your events (title, time, location, attendees, meeting link) only to work out when to leave and to show the countdown. It writes to your Calendar only when you tell it to: it creates an event (or a new calendar), changes the time and place, moves it, deletes it. On its own, it changes nothing. The one exception is a rule you switch on yourself: the “⏱ Running late” mark at the start of an event’s title. If the event is shared, the other attendees will see the mark too; you can remove it by hand.</li>
+  <li><strong>Travel.</strong> Travel time is calculated by Apple Maps. What goes to Apple Maps is the coordinate of your starting point (where you are now, or a place you saved yourself) and the event’s address, and nowhere else. None of it goes to the developer, and the app does not record or accumulate your location.</li>
+  <li><strong>“Always” location.</strong> Optional. It is needed for one thing: quietly marking “I’m leaving” when you drive away from your starting point. You turn it on yourself with the “Automatically notice when you leave” switch on the Travel screen; the departure zone is watched by iOS, and the app keeps no history of your movements. Without “Always” everything else works.</li>
+  <li><strong>Notifications, widgets and Live Activities</strong> are built on your phone from what is already on it. No server sends them, because the app has no servers.</li>
+  <li><strong>Together</strong> is off until you agree to it. Once on, you share only the free-time ranges you marked yourself, a label from a fixed list, and your own name. They live in your iCloud and are visible only to the people you sent an invitation to. Anyone in your circle can be removed, blocked and reported. The section below has the detail.</li>
+  <li><strong>The microphone</strong> is used only for “Your own phrases”: you record phrases so the app says “time to leave” in your own voice. Recordings stay on the device and are never uploaded.</li>
+  <li><strong>Pro</strong> is a one-time purchase through the App Store, not a subscription. It unlocks four more themes and a colour of your own, the blunt tone, and your own recorded phrases. The countdown and the system voice are free. Apple verifies the purchase; the app stores only a “purchased” flag on the device.</li>
+  <li><strong>No analytics, no ads.</strong> No analytics SDKs, no ad networks, no trackers.</li>
+  <li><strong>If you delete the app,</strong> its data on the device (settings, hidden events, voice recordings) goes with it. What the app put in your iCloud stays there until you delete it yourself, and is managed through your iCloud settings. You can erase your Together data beforehand: Settings → Together → My data.</li>
+</ul>
+
 <h2>Who is responsible</h2>
 <p>Five More Minutes is made by Viktoriia Seliverstova, an independent developer. You can get in touch on the <a href="support.html">support page</a>.</p>
 
 <h2>What the app uses, and why</h2>
-<p>"Uses" here means "reads on your device in order to show you a countdown". None of the categories below is sent to the developer or to anyone else.</p>
+<p>“Uses” here means “reads on your device in order to show you a countdown”. None of the categories below is sent to the developer or to anyone else.</p>
 
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
 <tr>
   <td>Calendar events: title, time, location, attendees, meeting link</td>
-  <td>To work out when you need to leave and show it on screen, in widgets and on the Lock Screen. The app also creates, edits, moves and deletes events in your Calendar, only when you tell it to or by a rule you switch on yourself (the “I’ll be late” mark in the event title), never on its own</td>
+  <td>To work out when you need to leave and show it on screen, in widgets and on the Lock Screen. The app also creates, edits, moves and deletes events in your Calendar, only when you tell it to or by a rule you switch on yourself (the “⏱ Running late” mark in the event title), never on its own</td>
   <td>In memory and in the app's protected container on your device. Only the short upcoming list is written there, to be read by the app's own widgets</td>
 </tr>
 <tr>
@@ -63,9 +78,9 @@
   <td>Not sent to the developer and never stored. Travel time is worked out on the device; the departure zone is watched by iOS itself. The coordinate goes only to Apple Maps, to get the route</td>
 </tr>
 <tr>
-  <td>Your settings: getting-ready buffer, travel mode, warning texts, hidden events, theme, tone, language</td>
+  <td>Your settings and choices: getting-ready buffer, travel mode, saved places (“Home”, “Work”), warning texts, hidden events, theme, tone, language</td>
   <td>So the app behaves the way you decided</td>
-  <td>On the device and, if you are signed in to iCloud, in your own private iCloud storage, which the developer cannot access</td>
+  <td>On the device and, if you are signed in to iCloud, in your own private iCloud storage, which the developer cannot access (what exactly syncs is in the “iCloud” section)</td>
 </tr>
 <tr>
   <td>Voice recordings (the "own phrases" feature, only if you turn it on)</td>
@@ -74,7 +89,7 @@
 </tr>
 <tr>
   <td>Pro purchase</td>
-  <td>To unlock four more themes and a colour of your own, the firm tone, and your own recorded phrases. The system voice for reminders is free</td>
+  <td>To unlock four more themes and a colour of your own, the blunt tone, and your own recorded phrases. The system voice for reminders is free</td>
   <td>Verified with Apple through StoreKit. The app only stores a "purchased" flag on the device</td>
 </tr>
 </table>
@@ -94,7 +109,7 @@
 <h2>Where data can leave the device</h2>
 <p><strong>Because you tapped — two cases:</strong></p>
 <ul>
-  <li><strong>"I'll be late"</strong> opens the system SMS or mail composer with prepared text. Nothing is sent until you tap Send, and it is sent by your own messaging account, not by the app.</li>
+  <li><strong>"Let them know I’m late"</strong> opens the system SMS or mail composer with prepared text. Nothing is sent until you tap Send, and it is sent by your own messaging account, not by the app.</li>
   <li><strong>"Directions"</strong> opens your chosen maps app and passes it the event address.</li>
 </ul>
 <p><strong>Without you doing anything — one case:</strong></p>
@@ -111,19 +126,27 @@
   <li><strong>the name you chose for yourself.</strong></li>
 </ul>
 <p>Nothing else goes: no event titles, no locations, no calendar, no indication of how much you have on, no location data.</p>
-<p><strong>Where it lives:</strong> in your own iCloud, in a private CloudKit database. Not on a developer's server — there is none. Access is granted through Apple's own mechanism (<code>CKShare</code>) only to the people you sent an invitation link to. Nobody can look you up by email or phone: that capability does not exist, Apple removed the relevant interface in iOS&nbsp;17.</p>
+<p><strong>Where it lives:</strong> in your own iCloud, in a private CloudKit database. Not on a developer's server — there is none. Access is granted through Apple's own mechanism (<code>CKShare</code>) only to the people you sent an invitation link to. While Together is on, Apple's notification service may quietly wake the app when someone in your circle updates their ranges; the developer takes no part in that channel. Nobody can look you up by email or phone: that capability does not exist, Apple removed the relevant interface in iOS&nbsp;17.</p>
 <p><strong>Your identity is your Apple ID.</strong> The app creates no accounts of its own, stores no passwords and never asks for access to your contacts.</p>
-<p><strong>How to delete it:</strong> Settings → Together → My data. The same screen shows exactly what is stored. "Remove all my windows" erases the ranges and keeps your circle; "Turn Together off" deletes the ranges, the circle, your name and the consent itself. There is no deactivate-without-delete.</p>
+<p><strong>How to delete it:</strong> Settings → Together → My data. The same screen shows exactly what is stored. "Remove all my time slots" erases the ranges and keeps your circle; "Turn Together off" deletes the ranges, the circle, your name and the consent itself. There is no deactivate-without-delete.</p>
 <p><strong>Your name and reports.</strong> Your name is checked before publication, because other people see it. Anyone in your circle can be removed, blocked (which works both ways) and reported — a report arrives by email at the address on the <a href="support.html">support page</a>.</p>
 
 <h2>iCloud</h2>
-<p>Settings sync between your devices through <em>your</em> iCloud (Key-Value Storage). That is your private Apple storage; the developer does not and cannot look into it. You can stop it by turning iCloud off for the app in system settings. Travel estimates are deliberately not synced — they are measured from one particular device's location.</p>
+<p>Only your own choices in the app sync between your devices, through <em>your</em> iCloud (key-value storage):</p>
+<ul>
+  <li>settings: getting-ready buffer, travel mode, theme, tone, language, warning texts and switches;</li>
+  <li>places you saved yourself (“Home”, “Work”): the name, the address and the coordinate found for that address — this is not your phone’s location;</li>
+  <li>hidden events and manual event-type marks (event identifiers only, no titles);</li>
+  <li>your departure history (“left on time”, “seven minutes late”) and your “Take:” lists;</li>
+  <li>if you use Together: your name, your circle and your block list, so a block applies on all your devices.</li>
+</ul>
+<p>That is your private Apple storage; the developer does not and cannot look into it. Not synced: travel time (it is measured from one particular device’s location), voice recordings, the “purchased” flag (StoreKit keeps that) and the Together consent (given on each device separately). You can stop syncing by turning iCloud off for the app in system settings.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children, collects no data and shows no ads. Age rating 4+.</p>
 
 <h2>Your rights</h2>
-<p>Because the developer never receives or stores your data, there is nothing to request, correct or delete from the developer. Everything the app keeps lives on your device and goes away with it: delete the app and your settings, hidden events and voice recordings are gone. Calendar, location (including "Always"), microphone and notification permissions can be withdrawn at any time in system settings; the app keeps working and explains what became unavailable. Events you created or changed in the app live in your Calendar and belong to it; you delete them there like any other event.</p>
+<p>Because the developer never receives or stores your data, there is nothing to request, correct or delete from the developer. Everything the app keeps lives on your device and goes away with it: delete the app and your settings, hidden events and voice recordings are gone. Calendar, location (including "Always"), microphone and notification permissions can be withdrawn at any time in system settings; the app keeps working and explains what became unavailable. Events you created or changed in the app live in your Calendar and belong to it; you delete them there like any other event. Data in your iCloud (the “iCloud” section and Together) stays there after the app is deleted until you delete it yourself: Together in the app (Settings → Together → My data), the rest in your iCloud settings.</p>
 <p>If you are in the EU or the UK: the legal basis for on-device processing is performance of our agreement with you (showing the countdown) together with your consent expressed through system permissions. No transfer off the device takes place that would require a separate basis.</p>
 
 <h2>Changes</h2>

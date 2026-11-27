@@ -34,98 +34,123 @@
 <header>
   <div class="name">Five More Minutes</div>
   <h1>Política de Privacidade</h1>
-  <p class="updated">Em vigor desde 25 de agosto de 2026. Atualizada: seção Together adicionada.</p>
+  <p class="updated">Em vigor desde 25 de agosto de 2026. Atualizada em 27 de novembro de 2026: incluída a seção “Como o app funciona”; esclarecido o que é sincronizado pelo iCloud e como funcionam a localização (“Sempre” para a marca “Estou saindo”), a edição e a exclusão de eventos, o Pro e o microfone.</p>
   <p class="lang"><a href="../en/privacy.html">English</a> · <a href="../ru/privacy.html">Русский</a> · <a href="../uk/privacy.html">Українська</a> · <a href="../de/privacy.html">Deutsch</a> · <a href="../es/privacy.html">Español</a> · <a href="../fr/privacy.html">Français</a> · <a href="../it/privacy.html">Italiano</a> · <a href="../ja/privacy.html">日本語</a> · <strong>Português</strong> · <a href="../ar/privacy.html">العربية</a></p>
 </header>
 
 <div class="card">
   <h2>Em resumo</h2>
-  <p>O app não coleta nenhum dado sobre você. Não tem contas, nem servidores, nem ferramentas de análise, nem publicidade, nem SDKs de terceiros. Tudo o que ele calcula é calculado no seu telefone e nunca sai dele.</p>
-  <p>A desenvolvedora não tem acesso à sua agenda, à sua localização, às suas gravações de voz nem às suas compras.</p>
+  <p>O app não coleta nenhum dado sobre você. Não tem contas, servidores, análise, anúncios nem SDKs de terceiros. Tudo o que ele calcula é calculado no seu telefone e não sai de lá.</p>
+  <p>A desenvolvedora não tem acesso ao seu calendário, à sua localização, às suas gravações de voz nem às suas compras.</p>
 </div>
+
+<h2>Como o app funciona</h2>
+<p>Em palavras simples: o que o app faz e o que acontece com os seus dados enquanto isso. Os detalhes estão na tabela e nas seções abaixo.</p>
+<ul>
+  <li><strong>Quando sair.</strong> O app pega o início do evento e subtrai o trajeto e o seu tempo de preparo (e o tempo de estacionar, se você definiu). O resultado é o momento de sair, e a contagem regressiva vai até esse momento, não até o início do compromisso.</li>
+  <li><strong>Calendário.</strong> O app lê os seus eventos (título, horário, local, participantes, link da reunião) só para calcular a saída e mostrar a contagem regressiva. No seu Calendário ele escreve apenas quando você manda: cria um evento (ou um calendário novo), muda horário e local, move, apaga. Por conta própria, não mexe em nada. A única exceção é uma regra que você mesmo ativou: a marca “⏱ Vou me atrasar ~N min” no começo do título do evento. Se o evento for compartilhado, os outros participantes também verão a marca; você pode removê-la à mão.</li>
+  <li><strong>Trajeto.</strong> O tempo de viagem é calculado pelo Mapas da Apple. Para o Mapas vão a coordenada do seu ponto de partida (onde você está agora ou um lugar que você mesmo salvou) e o endereço do evento, e para mais nenhum lugar. Nada disso vai para a desenvolvedora, e o app não grava nem acumula a sua localização.</li>
+  <li><strong>Localização “Sempre”.</strong> É opcional. Serve para uma única coisa: marcar em silêncio “Estou saindo” quando você se afasta do ponto de partida. Você a ativa com o interruptor “Detectar automaticamente a saída” na tela “Trajeto”; a zona de saída é vigiada pelo próprio iOS, e o app não guarda histórico dos seus deslocamentos. Sem “Sempre”, todo o resto funciona.</li>
+  <li><strong>Notificações, widgets e Live Activities</strong> são montados no seu telefone com o que já está nele. Nenhum servidor os envia, porque o app não tem servidores.</li>
+  <li><strong>Together (“Juntos”)</strong> fica desligado até você concordar. Ligado, você compartilha apenas os intervalos de tempo livre que marcou, um rótulo de uma lista pronta e o seu nome. Eles ficam no seu iCloud e só são vistos pelas pessoas para quem você enviou um convite. Qualquer pessoa do seu círculo pode ser removida, bloqueada e denunciada. O detalhe está na seção abaixo.</li>
+  <li><strong>O microfone</strong> serve apenas para “Suas próprias frases”: você grava frases para o app dizer “Está na hora” com a sua voz. As gravações ficam no aparelho e nunca são enviadas.</li>
+  <li><strong>Pro</strong> é uma compra única pela App Store, não uma assinatura. Libera mais quatro temas e uma cor própria, o tom direto e as suas frases gravadas. A contagem regressiva e a voz do sistema são grátis. A Apple verifica a compra; o app guarda no aparelho só uma marca de “comprado”.</li>
+  <li><strong>Sem análise e sem anúncios.</strong> Nenhum SDK de análise, nenhuma rede de anúncios, nenhum rastreador.</li>
+  <li><strong>Se você apagar o app,</strong> os dados dele no aparelho (ajustes, eventos ocultos, gravações de voz) vão junto. O que o app colocou no seu iCloud permanece lá até você apagar, e é gerenciado pelos ajustes do iCloud. Você pode apagar antes os seus dados do Together: Ajustes → Juntos → Meus dados.</li>
+</ul>
 
 <h2>Quem é responsável</h2>
 <p>O Five More Minutes é feito por Viktoriia Seliverstova, desenvolvedora independente. Você pode falar com ela pela <a href="support.html">página de suporte</a>.</p>
 
-<h2>O que o app usa, e para quê</h2>
-<p>«Usar» aqui quer dizer «ler no aparelho para mostrar uma contagem regressiva». Nenhuma das categorias abaixo é enviada à desenvolvedora nem a mais ninguém.</p>
+<h2>O que o app usa e para quê</h2>
+<p>“Usa” aqui significa “lê no seu aparelho para mostrar uma contagem regressiva”. Nenhuma das categorias abaixo é enviada à desenvolvedora nem a mais ninguém.</p>
 
 <table>
-<tr><th>Dados</th><th>Para quê</th><th>Onde ficam</th></tr>
+<tr><th>Dados</th><th>Finalidade</th><th>Onde ficam</th></tr>
 <tr>
-  <td>Eventos da agenda: título, horário, local, participantes, link da reunião</td>
-  <td>Calcular a que horas você precisa sair e mostrar isso na tela, nos widgets e na tela bloqueada</td>
-  <td>Na memória e no contêiner protegido do app no seu aparelho. Ali só é gravada a lista curta dos próximos eventos, para ser lida pelos widgets do próprio app</td>
+  <td>Eventos do calendário: título, horário, local, participantes, link da reunião</td>
+  <td>Calcular quando você precisa sair e mostrar isso na tela, nos widgets e na tela de bloqueio. O app também cria, edita, move e apaga eventos no seu Calendário, somente quando você manda ou por uma regra que você mesmo ativou (a marca “⏱ Vou me atrasar ~N min” no título do evento), nunca por conta própria</td>
+  <td>Na memória e no contêiner protegido do app no seu aparelho. Só a lista curta dos próximos eventos é gravada ali, para os widgets do próprio app lerem</td>
 </tr>
 <tr>
-  <td>Localização, enquanto o app está aberto</td>
-  <td>Estimar o tempo de trajeto até o endereço do evento usando o Apple Mapas</td>
-  <td>Nunca é guardada. O cálculo acontece no aparelho e fica nele</td>
+  <td>Localização: “Ao usar o app”; “Sempre” é opcional</td>
+  <td>“Ao usar o app” estima o tempo de viagem até o endereço de um evento com o Mapas da Apple. “Sempre” é necessária para uma única função: marcar em silêncio “Estou saindo” quando você se afasta do ponto de partida. Você a ativa com o interruptor “Detectar automaticamente a saída” na tela “Trajeto”; sem ela o app funciona, e a pergunta de costume depois do início do compromisso continua</td>
+  <td>Não é enviada à desenvolvedora e nunca é armazenada. O tempo de viagem é calculado no aparelho; a zona de saída é vigiada pelo próprio iOS. A coordenada vai somente para o Mapas da Apple, para obter a rota</td>
 </tr>
 <tr>
-  <td>Seus ajustes: margem para se arrumar, meio de transporte, textos de aviso, eventos ocultos, tema, tom, idioma</td>
-  <td>Para que o app se comporte como você decidiu</td>
-  <td>No aparelho e — se você estiver conectado ao iCloud — no seu próprio espaço privado do iCloud, ao qual a desenvolvedora não tem acesso</td>
+  <td>Seus ajustes e escolhas: margem de preparo, meio de deslocamento, lugares salvos (“Casa”, “Trabalho”), textos de aviso, eventos ocultos, tema, tom, idioma</td>
+  <td>Para o app se comportar como você decidiu</td>
+  <td>No aparelho e, se você estiver conectado ao iCloud, no seu armazenamento privado do iCloud, ao qual a desenvolvedora não tem acesso (o que exatamente é sincronizado está na seção “iCloud”)</td>
 </tr>
 <tr>
-  <td>Gravações de voz (função «Frases suas», só se você ativar)</td>
-  <td>Dizer com as suas palavras que é hora de sair</td>
-  <td>Só no contêiner do app no aparelho. Não são enviadas a lugar nenhum, nem para o iCloud</td>
+  <td>Gravações de voz (função “Suas próprias frases”, somente se você a ativar)</td>
+  <td>O microfone serve apenas para gravar as suas próprias frases, para dizer com as suas palavras que está na hora de sair</td>
+  <td>Somente no contêiner do app, no aparelho. Nunca são enviadas, nem para o iCloud</td>
 </tr>
 <tr>
   <td>Compra do Pro</td>
-  <td>Liberar temas, tom e voz</td>
-  <td>Verificada junto à Apple pelo StoreKit. O app guarda no aparelho apenas a marca «comprado»</td>
+  <td>Liberar mais quatro temas e uma cor própria, o tom direto e as suas frases gravadas. A voz do sistema para os lembretes é grátis</td>
+  <td>Verificada na Apple pelo StoreKit. O app guarda no aparelho apenas uma marca de “comprado”</td>
 </tr>
 </table>
 
 <h2>O que o app não faz</h2>
 <ul>
   <li>não cria contas nem pede cadastro;</li>
-  <li>não envia dados para servidores da desenvolvedora — eles não existem;</li>
-  <li>não usa análises, redes de anúncios, rastreadores nem bibliotecas de terceiros;</li>
-  <li>não rastreia você entre apps e sites (App Tracking Transparency não se aplica — não há rastreamento);</li>
-  <li>não vende nem repassa dados a terceiros;</li>
-  <li>não lê o conteúdo das suas reuniões para nenhuma finalidade além de mostrar a contagem regressiva.</li>
+  <li>não envia dados a servidores da desenvolvedora — eles não existem;</li>
+  <li>não usa análise, redes de anúncios, rastreadores nem bibliotecas de terceiros;</li>
+  <li>não rastreia você entre apps e sites (o App Tracking Transparency não se aplica — não há rastreamento);</li>
+  <li>não vende nem repassa dados;</li>
+  <li>não lê o conteúdo dos seus compromissos para nenhum fim além de mostrar a contagem regressiva;</li>
+  <li>não cria, edita, move nem apaga eventos do calendário por conta própria, somente quando você manda ou por uma regra que você mesmo ativou;</li>
+  <li>não acompanha a sua localização para a desenvolvedora: mesmo com a permissão “Sempre”, a sua localização não sai do telefone, exceto o pedido de rota ao Mapas da Apple.</li>
 </ul>
 
-<h2>Onde os dados podem sair do aparelho</h2>
+<h2>Para onde os dados podem ir, por uma ação sua</h2>
 <p><strong>Porque você tocou — dois casos:</strong></p>
 <ul>
-  <li><strong>«Vou me atrasar»</strong> abre o SMS do sistema ou o rascunho de e-mail com o texto pronto. Nada é enviado até você tocar em «Enviar», e o envio sai da sua própria conta, não do app.</li>
-  <li><strong>«Rota»</strong> abre o app de mapas que você escolheu e passa a ele o endereço do evento.</li>
+  <li><strong>“Avisar que vou me atrasar”</strong> abre a tela do sistema de SMS ou e-mail com um texto pronto. Nada é enviado até você tocar em Enviar, e o envio é feito pelos seus próprios meios de mensagem, não pelo app.</li>
+  <li><strong>“Rota”</strong> abre o app de mapas que você escolheu e passa a ele o endereço do evento.</li>
 </ul>
 <p><strong>Sem você fazer nada — um caso:</strong></p>
 <ul>
-  <li><strong>A estimativa de trajeto</strong> consulta o serviço de mapas da Apple para traçar uma rota. Isso acontece por conta própria, quando o app lê a sua agenda: o horário de sair é calculado com antecedência, porque de outro modo você só saberia tarde demais — no instante em que ele já teria chegado. É feito para os poucos eventos próximos que têm endereço. A consulta segue as regras de privacidade da Apple; a desenvolvedora não a vê.</li>
+  <li><strong>O cálculo do trajeto</strong> consulta o serviço de mapas da Apple para traçar uma rota. Isso acontece sozinho, quando o app lê o seu calendário: o horário de saída é calculado com antecedência, senão você ficaria sabendo tarde, quando ele já tivesse chegado. É feito para os poucos eventos mais próximos que têm endereço. A consulta segue as regras de privacidade da Apple; a desenvolvedora não a vê.</li>
 </ul>
 
-<h2>Together: o tempo livre que você escolhe compartilhar</h2>
-<p>O Together é uma função à parte, desligada de fábrica. Enquanto você não a ligar com consentimento explícito, nada sai do seu aparelho, e tudo o que está acima vale sem ressalvas.</p>
-<p>Se você ligar, saem do aparelho <strong>exatamente três coisas</strong>:</p>
+<h2>Together (“Juntos”): o tempo livre que você escolhe compartilhar</h2>
+<p>O Together é uma função à parte, desligada por padrão. Enquanto você não a ativar com consentimento explícito, nada sai do seu aparelho, e tudo o que está acima vale sem ressalvas.</p>
+<p>Se você a ativar, saem do aparelho <strong>exatamente três coisas</strong>:</p>
 <ul>
-  <li><strong>as faixas de horário que você mesmo marcou</strong> — não todo o seu tempo livre, só o que foi marcado;</li>
-  <li><strong>o rótulo da faixa</strong>, de uma lista fixa («passear», «café») — não existe campo de texto livre;</li>
+  <li><strong>os intervalos de tempo que você mesmo marcou</strong> — não todo o seu tempo livre, só o que você marcou;</li>
+  <li><strong>o rótulo do intervalo</strong>, de uma lista pronta (“passear”, “café”) — não há campo de texto livre;</li>
   <li><strong>o nome que você escolheu para si.</strong></li>
 </ul>
-<p>Nada mais sai: nem títulos de eventos, nem locais, nem a sua agenda, nem qualquer indício de quanto você tem pela frente, nem dados de localização.</p>
-<p><strong>Onde isso fica:</strong> no seu próprio iCloud, em um banco de dados privado do CloudKit. Não em um servidor da desenvolvedora — ele não existe. O acesso é concedido pelo mecanismo da própria Apple (<code>CKShare</code>) apenas às pessoas a quem você enviou um link de convite. Ninguém consegue encontrar você por e-mail ou telefone: essa possibilidade não existe, a Apple retirou a interface correspondente no iOS&nbsp;17.</p>
-<p><strong>Sua identidade é o seu Apple ID.</strong> O app não cria contas próprias, não guarda senhas e nunca pede acesso aos seus contatos.</p>
-<p><strong>Como apagar:</strong> Ajustes → Juntos → Meus dados. A mesma tela mostra o que exatamente está guardado. «Remover todas as minhas janelas» apaga as faixas e mantém o seu círculo; «Desligar o Together» apaga as faixas, o círculo, o seu nome e o próprio consentimento. Não existe desativar sem apagar.</p>
-<p><strong>Seu nome e denúncias.</strong> Seu nome é conferido antes de ser publicado, porque outras pessoas o veem. Qualquer pessoa do seu círculo pode ser removida, bloqueada (vale nos dois sentidos) e denunciada — a denúncia chega por e-mail ao endereço indicado na <a href="support.html">página de suporte</a>.</p>
+<p>Nada mais sai: nem títulos de eventos, nem locais, nem o seu calendário, nem o quanto você tem para fazer, nem localização.</p>
+<p><strong>Onde fica:</strong> no seu próprio iCloud, em um banco de dados privado do CloudKit. Não em um servidor da desenvolvedora — ele não existe. O acesso é concedido pelo mecanismo da Apple (<code>CKShare</code>) somente às pessoas para quem você mesmo enviou um link de convite. Enquanto o Together estiver ligado, o serviço de notificações da Apple pode acordar o app em silêncio quando alguém do seu círculo atualizar os intervalos; a desenvolvedora não participa desse canal. Ninguém consegue encontrar você por e-mail ou telefone: essa possibilidade não existe, a Apple removeu a interface correspondente no iOS&nbsp;17.</p>
+<p><strong>Sua identidade é o seu ID Apple.</strong> O app não cria contas próprias, não guarda senhas e nunca pede acesso aos seus contatos.</p>
+<p><strong>Como apagar:</strong> Ajustes → Juntos → Meus dados. A mesma tela mostra exatamente o que está guardado. “Remover todos os meus horários” apaga os intervalos e mantém o seu círculo; “Desligar o Together” apaga os intervalos, o círculo, o seu nome e o próprio consentimento. Não existe desativar sem apagar.</p>
+<p><strong>Seu nome e as denúncias.</strong> O seu nome é verificado antes da publicação, porque outras pessoas o veem. Qualquer pessoa do seu círculo pode ser removida, bloqueada (vale nos dois sentidos) e denunciada — a denúncia chega por e-mail ao endereço da <a href="support.html">página de suporte</a>.</p>
 
 <h2>iCloud</h2>
-<p>Os ajustes se sincronizam entre os seus aparelhos pelo <em>seu</em> iCloud (Key-Value Storage). É o seu espaço privado da Apple; a desenvolvedora não olha dentro dele e não pode. Você pode interromper isso desligando o iCloud para o app nos ajustes do sistema. Os tempos de trajeto não são sincronizados de propósito: foram medidos a partir da localização de um aparelho específico.</p>
+<p>Entre os seus aparelhos, pelo <em>seu</em> iCloud (armazenamento chave-valor), só são sincronizadas as suas próprias escolhas no app:</p>
+<ul>
+  <li>ajustes: margem de preparo, meio de deslocamento, tema, tom, idioma, textos de aviso e interruptores;</li>
+  <li>os lugares que você mesmo salvou (“Casa”, “Trabalho”): o nome, o endereço e a coordenada encontrada para esse endereço — não é a localização do seu telefone;</li>
+  <li>eventos ocultos e marcas manuais do tipo de evento (somente identificadores, sem títulos);</li>
+  <li>o histórico das suas saídas (“saiu na hora”, “sete minutos depois”) e as suas listas de “Levar”;</li>
+  <li>se você usa o Together: o seu nome, o seu círculo e a sua lista de bloqueados, para que um bloqueio valha em todos os seus aparelhos.</li>
+</ul>
+<p>É o seu armazenamento privado da Apple; a desenvolvedora não olha dentro dele e não pode olhar. Não são sincronizados: o tempo de viagem (ele é medido a partir da localização de um aparelho específico), as gravações de voz, a marca de “comprado” (quem a guarda é o StoreKit) e o consentimento do Together (dado em cada aparelho separadamente). Você pode interromper a sincronização desligando o iCloud para o app nos ajustes do sistema.</p>
 
 <h2>Crianças</h2>
-<p>O app não é voltado a crianças, não coleta dados e não mostra anúncios. Classificação etária 4+.</p>
+<p>O app não é voltado especificamente a crianças, não coleta dados e não exibe anúncios. Classificação etária: 4+.</p>
 
 <h2>Seus direitos</h2>
-<p>Como a desenvolvedora nunca recebe nem guarda os seus dados, não há nada a pedir, corrigir ou apagar junto a ela. Tudo o que o app mantém está no seu aparelho e vai embora com ele: apague o app e os ajustes, os eventos ocultos e as gravações de voz somem. As permissões de agenda, localização, microfone e notificações podem ser retiradas a qualquer momento nos ajustes do sistema; o app continua funcionando e explica o que deixou de estar disponível.</p>
-<p>Se você estiver na UE ou no Reino Unido: a base legal do tratamento no aparelho é a execução do nosso acordo com você (mostrar a contagem regressiva), junto com o seu consentimento manifestado pelas permissões do sistema. Não ocorre nenhuma transferência para fora do aparelho que exigisse uma base separada.</p>
+<p>Como a desenvolvedora não recebe nem armazena os seus dados, não há nada a solicitar, corrigir ou apagar com ela. Tudo o que o app guarda fica no seu aparelho e vai embora com ele: apague o app e os seus ajustes, eventos ocultos e gravações de voz somem. As permissões de calendário, localização (inclusive “Sempre”), microfone e notificações podem ser retiradas a qualquer momento nos ajustes do sistema; o app continua funcionando e explica o que deixou de estar disponível. Os eventos que você criou ou alterou no app ficam no seu Calendário e pertencem a ele; você os apaga lá como qualquer outro evento. Os dados no seu iCloud (seção “iCloud” e Together) permanecem lá depois que o app é apagado, até você apagá-los: o Together, no app (Ajustes → Juntos → Meus dados); o resto, nos ajustes do iCloud.</p>
+<p>Se você estiver na UE ou no Reino Unido: a base legal do tratamento no aparelho é a execução do contrato com você (mostrar a contagem regressiva) junto com o seu consentimento, dado pelas permissões do sistema. Não ocorre nenhuma transferência para fora do aparelho que exija uma base distinta.</p>
 
-<h2>Mudanças</h2>
-<p>Se esta política mudar, a nova versão aparecerá nesta página com uma data nova. Mudanças relevantes serão descritas nas notas de versão na App Store.</p>
+<h2>Alterações</h2>
+<p>Se esta política mudar, a nova versão aparecerá nesta página com uma nova data. As mudanças relevantes serão descritas nas notas de versão da App Store.</p>
 
 <footer>
   <p>Five More Minutes · <a href="index.html">sobre o app</a> · <a href="support.html">suporte</a></p>
