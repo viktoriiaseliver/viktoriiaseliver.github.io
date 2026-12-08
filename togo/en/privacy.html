@@ -36,13 +36,14 @@
 <h2>How it works</h2>
 <p>Togo is a diary on your phone. You record walks, food, water, stools, medication, weight and photos in the app’s database. The verdict, the intervals and the reminders are worked out on the phone itself.</p>
 <p>Widgets and the Lock Screen read the same database from the app’s shared storage on the same device — they request nothing over the network.</p>
-<p>The app has no server of its own and no account. Data leaves the phone in three ways, each described below: your iCloud, the shared diary with your family, and files you export yourself.</p>
+<p>The app has no server of its own and no account. Data leaves the app in four ways, each described below: your iCloud, the shared diary with your family, files you export, and pictures you save to Photos.</p>
 <h2>What is stored, and where</h2>
 <p>Your dog’s records — walks, food, water, stools, incidents, training, weight, treatment schedules, lab results, vet visits, photos attached to entries — are kept in a database on the device and in the storage shared by the app and its widgets.</p>
-<p>Photos attached to entries and pictures of documents are shrunk when you add them: the long side is at most 1600 pixels. Your dog’s photo is stored in the database and is copied to iCloud with it; the app background is a file on the phone and does not go to iCloud. The widget reads both from this same phone.</p>
+<p>Photos attached to entries and pictures of documents are shrunk when you add them: the long side is at most 1600 pixels. Your dog’s photo is stored in the database and is copied to iCloud with it; a copy of it for the background and the widgets is a file on the phone. The widget reads all of this from this same phone.</p>
 <p>If iCloud is on and available to the app, the whole database, photos included, is copied automatically to your private iCloud database (Apple’s CloudKit). That is your storage on Apple’s servers, not ours: whoever signs in with your Apple ID can reach it. We cannot. The copy is there so the diary survives a reinstall and appears on a new phone.</p>
 <p>If iCloud is off or unavailable, the diary stays on the phone only, and you need to save it to a file yourself: “Settings → Transfer and restore”.</p>
-<p>The app asks for the camera only when you take a photo. You can send a PDF or a picture to Togo with “Share”: the file stays on your phone as one of the dog’s documents.</p>
+<p>The app asks for the camera only when you take a photo. You can send a PDF or a picture to Togo with “Share”: a picture of it is saved to the dog’s documents (for a PDF, the first page only) and is kept in the diary like your other photos.</p>
+<p>A picture from the Photos gallery in Togo can be saved to Photos on your iPhone — only when you tap. The app only adds the picture and reads nothing from your library; from then on it follows your Photos settings, iCloud Photos included.</p>
 <h2>What we do not collect</h2>
 <p>We collect no advertising identifiers, we use no trackers, we show no ads and we include no third-party SDKs — no analytics, no advertising, no crash reporting.</p>
 <p>The app never asks for App Tracking Transparency, because there is no tracking to ask about. The app’s privacy manifest declares no tracking and no data collection.</p>
