@@ -6,15 +6,17 @@
 <title>Apps · Приложения — Viktoriia Seliverstova</title>
 <link rel="alternate" hreflang="en" href="https://viktoriiaseliver.github.io/en/index.html">
 <link rel="alternate" hreflang="ru" href="https://viktoriiaseliver.github.io/ru/index.html">
+<link rel="alternate" hreflang="fr" href="https://viktoriiaseliver.github.io/fr/index.html">
+<link rel="alternate" hreflang="uk" href="https://viktoriiaseliver.github.io/uk/index.html">
+<link rel="alternate" hreflang="kk" href="https://viktoriiaseliver.github.io/kk/index.html">
 <link rel="alternate" hreflang="x-default" href="https://viktoriiaseliver.github.io/en/index.html">
 <link rel="stylesheet" href="style.css">
 <script>
 (function () {
   var wanted = navigator.languages || [navigator.language || "en"];
   for (var i = 0; i < wanted.length; i++) {
-    var tag = String(wanted[i]).toLowerCase();
-    if (tag.indexOf("ru") === 0) { location.replace("ru/index.html"); return; }
-    if (tag.indexOf("en") === 0) { location.replace("en/index.html"); return; }
+    var tag = String(wanted[i]).toLowerCase().slice(0, 2);
+    if (["en", "ru", "fr", "uk", "kk"].indexOf(tag) > -1) { location.replace(tag + "/index.html"); return; }
   }
   location.replace("en/index.html");
 })();
