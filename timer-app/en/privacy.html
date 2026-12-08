@@ -65,7 +65,7 @@
 <p>Five More Minutes is made by Viktoriia Seliverstova, an independent developer. You can get in touch on the <a href="support.html">support page</a>.</p>
 
 <h2>What the app uses, and why</h2>
-<p>“Uses” here means “reads on your device in order to show you a countdown”. None of the categories below is sent to the developer or to anyone else.</p>
+<p>“Uses” here means “reads on your device in order to show you a countdown”. None of the categories below is sent to the developer; what does leave your device, and where it goes (Apple, your iCloud, the people you write to), is described in the sections below.</p>
 
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
@@ -135,7 +135,7 @@
 <p><strong>Where it lives:</strong> in your own iCloud, in a private CloudKit database. Not on a developer's server — there is none. Access to your circle is granted through Apple’s own mechanism (<code>CKShare</code>) to the people you send an invitation link to. Your windows and replies are also written to circles you enter through someone else’s link: they live in the iCloud of that circle’s owner, and its members see them. While Together is on, Apple's notification service may quietly wake the app when someone in your circle updates their ranges; the developer takes no part in that channel. Nobody can look you up by email or phone: that capability does not exist, Apple removed the relevant interface in iOS&nbsp;17.</p>
 <p><strong>Your identity is your Apple ID.</strong> The app creates no accounts of its own, stores no passwords and never asks for access to your contacts.</p>
 <p><strong>How to delete it:</strong> Settings → Circle → My Together data. The same screen shows exactly what is stored. "Remove all my time slots" erases the ranges and keeps your circle; "Turn Together off" deletes your windows (in other people’s circles too), your circle, your name and the consent. Invitations and replies with your name left in other people’s circles are not removed. There is no deactivate-without-delete.</p>
-<p><strong>Your name and reports.</strong> Your name is checked before publication, because other people see it. “Remove from circle” and “Block” take away the person’s access to your circle; after blocking you also stop seeing their windows and invitations. But if you are in their circle through their link, neither button takes you out of it: your new windows keep going there and they see them. You can report a person — a report arrives by email at the address on the <a href="support.html">support page</a>.</p>
+<p><strong>Your name and reports.</strong> Your name is checked before publication, because other people see it. “Remove from circle” and “Block” take away the person’s access to your circle; after blocking you also stop seeing their windows and invitations. But if you are in their circle through their link, neither button takes you out of it: your new windows keep going there and they see them. You can report a person — a report arrives by email at the address on the <a href="support.html">support page</a>. Reporting a person also blocks them, even if the email is never sent.</p>
 
 <h2>iCloud</h2>
 <p>Only your own choices in the app sync between your devices, through <em>your</em> iCloud (key-value storage):</p>
